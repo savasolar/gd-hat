@@ -5,7 +5,7 @@
 	(uuid "8b1babc5-36d9-4d26-ba12-dc5855cda4da")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Socket"
+		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x04_Socket"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
+			(property "Description" "Generic connector, single row, 01x04, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,7 +100,19 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_Socket_1_1"
+			(symbol "Conn_01x04_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -0.508 0)
@@ -117,6 +129,30 @@
 					(pts
 						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -149,8 +185,20 @@
 						(type none)
 					)
 				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -168,7 +216,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -178,6 +226,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -446,23 +530,23 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 102.87) (xy 99.06 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c7efa42-aa3d-4ef8-b0b9-b124e6292337")
-	)
-	(wire
-		(pts
-			(xy 95.25 105.41) (xy 104.14 105.41)
+			(xy 95.25 105.41) (xy 119.38 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "269b704f-4b79-4916-9ddc-91c2c5f223b8")
+	)
+	(wire
+		(pts
+			(xy 99.06 87.63) (xy 104.14 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "281177c0-215a-4f80-baae-f53ec2b0afee")
 	)
 	(wire
 		(pts
@@ -496,13 +580,73 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 69.85) (xy 99.06 69.85)
+			(xy 99.06 76.2) (xy 109.22 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d205a68-8cc9-4859-a47d-188a06cb6726")
+		(uuid "4b6316bc-36ca-4756-a462-d016da5a401a")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 119.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be28182-7615-4152-a1e7-f976f2be25e7")
+	)
+	(wire
+		(pts
+			(xy 104.14 87.63) (xy 104.14 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dbb9f7e-cc15-4aa9-a5da-b7b14d125e47")
+	)
+	(wire
+		(pts
+			(xy 104.14 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7778a149-b79a-4c4f-a74c-b83f003e0459")
+	)
+	(wire
+		(pts
+			(xy 109.22 81.28) (xy 109.22 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7986b392-4dd8-4edf-9385-e80ccd7a60c8")
+	)
+	(wire
+		(pts
+			(xy 99.06 77.47) (xy 99.06 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c360e42-271b-49b5-92c9-ccf062fe18c5")
+	)
+	(wire
+		(pts
+			(xy 99.06 95.25) (xy 99.06 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cbc69cd-994d-4e18-9856-c6a2bd1fbe0b")
 	)
 	(wire
 		(pts
@@ -516,43 +660,33 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 72.39) (xy 99.06 72.39)
+			(xy 99.06 73.66) (xy 109.22 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a1dc9c1d-c6b8-4bb4-9164-b64160734395")
+		(uuid "bafa5a19-d45b-49cb-9a41-5abdaa932e09")
 	)
 	(wire
 		(pts
-			(xy 99.06 102.87) (xy 99.06 95.25)
+			(xy 119.38 88.9) (xy 119.38 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c3a3bb48-4101-4ca1-96f6-4fcc66f8aec2")
+		(uuid "c28a2ce0-dfb4-46f1-8848-9ce58403a619")
 	)
 	(wire
 		(pts
-			(xy 99.06 69.85) (xy 99.06 62.23)
+			(xy 99.06 62.23) (xy 99.06 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cbc8257b-e83d-4797-b2eb-6748f7e9c0d6")
-	)
-	(wire
-		(pts
-			(xy 99.06 72.39) (xy 99.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d07776fb-cadf-4f90-8813-40660aede4a4")
+		(uuid "cba516a3-38c6-4b15-97d3-70a126810e4f")
 	)
 	(global_label "LED"
 		(shape input)
@@ -603,19 +737,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 109.22 69.85 0)
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 114.3 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35fe7952-a671-41e2-9cec-cd856cecf9fc")
 		(property "Reference" "J6"
-			(at 110.49 69.8499 0)
+			(at 115.57 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -625,8 +759,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 110.49 72.3899 0)
+		(property "Value" "FSW_LED"
+			(at 115.57 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -636,8 +770,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 109.22 69.85 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 114.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -648,7 +782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 69.85 0)
+			(at 114.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -658,8 +792,19 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 109.22 69.85 0)
+		(property "Description" ""
+			(at 114.3 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C144395"
+			(at 114.3 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -674,6 +819,12 @@
 		)
 		(pin "1"
 			(uuid "e001f1af-84b4-4080-9643-4c6dc7404c83")
+		)
+		(pin "4"
+			(uuid "393dcc74-71cc-4279-aa20-caca9a69629f")
+		)
+		(pin "3"
+			(uuid "ca4643fa-122a-4001-b330-ced7a5030354")
 		)
 		(instances
 			(project "pedalboard-soundcard"
@@ -835,88 +986,6 @@
 			(project "pedalboard-soundcard"
 				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866/cec21c54-d49e-4785-84a3-35f3b3eef00f"
 					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 109.22 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b09361c1-58e1-40b9-9684-b5971841f7fd")
-		(property "Reference" "J7"
-			(at 110.49 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 110.49 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 109.22 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 109.22 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "544ade77-4fc5-496b-8f87-36c88220d492")
-		)
-		(pin "1"
-			(uuid "3d3b3fbc-8858-4f1e-a6b9-f2176981897b")
-		)
-		(instances
-			(project "pedalboard-soundcard"
-				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866/cec21c54-d49e-4785-84a3-35f3b3eef00f"
-					(reference "J7")
 					(unit 1)
 				)
 			)
